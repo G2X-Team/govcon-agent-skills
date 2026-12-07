@@ -1,5 +1,17 @@
 # Changelog
 
+## 2.3.0 (2026-12-07)
+
+### Added
+
+- New standalone workflow skill (28 skills total): `govcon-award-notice-review` for verifying federal awards and contract vehicles against matched SAM Award Notices, cited summaries, exact spending totals and vendor socioeconomic status.
+- New end-to-end workflow under `skills/govcon-mcp/workflows/`: `award-notice-and-citation-check.md` (12 workflows total).
+
+### Changed
+
+- Updated `govcon-mcp` skill to `1.6.0` and refreshed `skills/govcon-mcp/references/awards-vehicles.md` and `skills/govcon-mcp/references/companies.md` to cover matched SAM Award Notice summaries on award and vehicle lookups, exact-only totals, and the `Certifications checked: no` guard.
+- `cookbook/verify-a-vendors-socioeconomic-status.md`: synced with the official G2X docs cookbook to clarify that `Certifications checked: no` means unchecked rather than uncertified.
+
 ## 2.2.1 (2026-11-27)
 
 ### Changed

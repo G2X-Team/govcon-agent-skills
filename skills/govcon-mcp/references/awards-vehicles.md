@@ -7,7 +7,7 @@ Use these tools to count and segment award spending, research a contract vehicle
 Run one governed query over awards, opportunities, vehicles and protests. Prefer it for counts, totals and a bounded complete list instead of adding up a first page yourself.
 
 - Inputs: `command` (required). Run `{"command": "help"}` first, then `"<source> --help"` for that source's filters. Verbs are `list`, `search`, `get`, `count` and, for awards, `aggregate`. Sources are `awards`, `opportunities`, `vehicles` and `protests`.
-- Output: matching records, counts or totals with the exact total. Every list answer says when it was cut. A large answer returns its first page and saves the whole fetched set as a workbook in the user's G2X account to download. Say whether a workbook covers the whole query or a bounded subset. If exact totals are unavailable, label the analysis as a sample.
+- Output: matching records, counts or totals when exact totals are available, plus matched SAM Award Notices and cited summaries on award and vehicle detail lookups when present. Every list answer says when it was cut. A large answer returns its first page and saves the whole fetched set as a workbook in the user's G2X account to download. Say whether a workbook covers the whole query or a bounded subset. If exact totals are unavailable, label the analysis as a sample.
 - Plan: all plans. Protests queries return data only from the Starter Team plan up; the protests help screen answers on every plan. This tool can save a new workbook file, so it is not read only and it is not on the research endpoint.
 - Example: `{"command": "awards aggregate --by awarding_agency --naics 541512 --fy 2025"}`
 

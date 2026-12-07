@@ -39,6 +39,7 @@ Excerpt. The answer was for UNICARE BUILDING MAINTENANCE, INC.
 - Official registration records remain the authority. This lookup is for screening and for knowing where to look. It does not establish eligibility for a set-aside, and the contracting officer's determination does not rest on it.
 - Read the wording closely. "Self Certified Small Disadvantaged Business" and "Self-Certified HUBZone Joint Venture" are self-certifications, while "SBA Certified Hub Zone Firm" is a separate SBA entry. Do not treat the two kinds as the same.
 - Registration status and expiration are not shown, and a certification can lapse, so confirm the vendor's registration is active and current. An empty result means "not on record here", not "not certified". Size status depends on your requirement's NAICS code, and this lookup does not decide it.
+- If **Certifications checked** is **no**, G2X holds no complete certification record for the vendor, so the lookup has not checked its status. Read that as "not checked", not as "no certifications", and confirm the status in the official records.
 
 ## Check it
 

@@ -54,7 +54,7 @@ Find potential teaming partners in one NAICS code, ranked by awards.
 Return one company's SAM socioeconomic certifications by UEI, such as 8(a), SDVOSB, HUBZone and WOSB, plus its registration purpose. Do not invent certifications from a company name or website.
 
 - Inputs: `uei` (required).
-- Output: one answer with the company's certifications and registration purpose.
+- Output: one answer with the company's certifications and registration purpose. If `Certifications checked` is `no`, G2X holds no complete certification record for that vendor; read it as unchecked rather than uncertified and confirm in official SAM.gov records.
 - Plan: all plans. Read only. On the research endpoint: yes.
 - Example: `{"uei": "<12-character UEI>"}`
 
