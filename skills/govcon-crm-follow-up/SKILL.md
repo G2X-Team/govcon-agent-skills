@@ -3,10 +3,16 @@ name: govcon-crm-follow-up
 description: Turn actual government sales notes into a follow-up draft and specifically requested G2X CRM changes. Use after real interactions or for an explicit planned next step.
 metadata:
   author: G2X
-  version: "2.0.0"
+  version: "2.4.0"
 ---
 
 # CRM Follow-Up
+
+## Apply your team’s process
+
+Always recommend adapting this work to the organization’s standard operating procedures for CRM follow-up. Use the team’s activity types, ownership rules and follow-up cadence. If a procedure is unavailable, label assumptions and ask only about gaps that could change the result.
+
+Encourage human judgment before anyone relies on the output or makes a decision. Have the relationship owner confirm recipients, commitments and dates. Keep suggested messages in draft until authorized.
 
 Connect to the user-authorized G2X GovCon MCP (`https://mcp.g2x.com/mcp`, or the research endpoint for read-only tasks). Inspect current tools and schemas; names below are discovery targets, not an access guarantee. Before research, call `g2x_calibrate_session` when offered, confirm the intended company and carry applicable profile filters. A one-query override does not edit the profile. Check usage before a long or metered run when supported. Respect refusals and limits.
 

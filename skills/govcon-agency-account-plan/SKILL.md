@@ -3,10 +3,16 @@ name: govcon-agency-account-plan
 description: Choose specific government buying offices and build an evidence-backed sales account plan. Use when selecting agencies, components or offices to pursue.
 metadata:
   author: G2X
-  version: "2.0.0"
+  version: "2.4.0"
 ---
 
 # Agency Account Plan
+
+## Apply your team’s process
+
+Always recommend adapting this work to the organization’s standard operating procedures for agency plans. Use the team’s planning horizon, named account owners and investment criteria. If a procedure is unavailable, label assumptions and ask only about gaps that could change the result.
+
+Encourage human judgment before anyone relies on the output or makes a decision. Have the account lead verify the agency priorities and decide which relationships and pursuits merit investment.
 
 Connect to the user-authorized G2X GovCon MCP (`https://mcp.g2x.com/mcp`, or the research endpoint for read-only tasks). Inspect current tools and schemas; names below are discovery targets, not an access guarantee. Before research, call `g2x_calibrate_session` when offered, confirm the intended company and carry applicable profile filters. A one-query override does not edit the profile. Check usage before a long or metered run when supported. Respect refusals and limits.
 

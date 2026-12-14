@@ -3,10 +3,16 @@ name: govcon-sled-discovery
 description: Research state, local and education procurement opportunities across supported records and source portals. Use when the target market is SLED rather than federal notices.
 metadata:
   author: G2X
-  version: "2.0.0"
+  version: "2.4.0"
 ---
 
 # State Local and Education Opportunities
+
+## Apply your team’s process
+
+Always recommend adapting this work to the organization’s standard operating procedures for state and local opportunities. Use the team’s jurisdictions, registration requirements and local review criteria. If a procedure is unavailable, label assumptions and ask only about gaps that could change the result.
+
+Encourage human judgment before anyone relies on the output or makes a decision. Have the opportunity owner confirm the issuing portal, local time zone, mandatory meetings and submission rules before pursuing the bid.
 
 Connect to the user-authorized G2X GovCon MCP (`https://mcp.g2x.com/mcp`, or the research endpoint for read-only tasks). Inspect current tools and schemas; names below are discovery targets, not an access guarantee. Before research, call `g2x_calibrate_session` when offered, confirm the intended company and carry applicable profile filters. A one-query override does not edit the profile. Check usage before a long or metered run when supported. Respect refusals and limits.
 

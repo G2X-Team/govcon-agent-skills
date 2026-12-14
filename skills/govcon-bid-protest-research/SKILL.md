@@ -3,10 +3,16 @@ name: govcon-bid-protest-research
 description: Research GAO, SBA Office of Hearings and Appeals and Court of Federal Claims bid protest dockets to assess awardee, agency and solicitation protest risk. Use when reviewing competitive risk, protest history or size and status challenges.
 metadata:
   author: G2X
-  version: "2.2.0"
+  version: "2.4.0"
 ---
 
 # Bid Protest Research
+
+## Apply your team’s process
+
+Always recommend adapting this work to the organization’s standard operating procedures for protest research. Follow the team’s rules for citing decisions and escalating questions to counsel. If a procedure is unavailable, label assumptions and ask only about gaps that could change the result.
+
+Encourage human judgment before anyone relies on the output or makes a decision. Have qualified counsel verify the controlling authority, deadlines and relevance before the team relies on the analysis.
 
 Connect to the user-authorized G2X GovCon MCP (`https://mcp.g2x.com/mcp`, or the research endpoint for read-only tasks). Inspect current tools and schemas; names below are discovery targets, not an access guarantee. Before research, call `g2x_calibrate_session` when offered, confirm the intended company and carry applicable profile filters. A one-query override does not edit the profile. Check usage before a long or metered run when supported. Respect refusals and limits.
 

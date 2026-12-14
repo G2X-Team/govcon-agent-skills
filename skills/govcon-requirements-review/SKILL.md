@@ -3,10 +3,16 @@ name: govcon-requirements-review
 description: Read a government solicitation package and build a cited requirements working list. Use before proposal planning or a company-fit assessment.
 metadata:
   author: G2X
-  version: "2.0.0"
+  version: "2.4.0"
 ---
 
 # Solicitation Requirements Review
+
+## Apply your team’s process
+
+Always recommend adapting this work to the organization’s standard operating procedures for requirements reviews. Use the team’s matrix columns, responsibility assignments and compliance definitions. If a procedure is unavailable, label assumptions and ask only about gaps that could change the result.
+
+Encourage human judgment before anyone relies on the output or makes a decision. Have the compliance lead check mandatory language, amendments and source citations before accepting coverage or marking a requirement complete.
 
 Connect to the user-authorized G2X GovCon MCP (`https://mcp.g2x.com/mcp`, or the research endpoint for read-only tasks). Inspect current tools and schemas; names below are discovery targets, not an access guarantee. Before research, call `g2x_calibrate_session` when offered, confirm the intended company and carry applicable profile filters. A one-query override does not edit the profile. Check usage before a long or metered run when supported. Respect refusals and limits.
 

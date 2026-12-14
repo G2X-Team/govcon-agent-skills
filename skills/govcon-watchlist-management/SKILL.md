@@ -3,10 +3,16 @@ name: govcon-watchlist-management
 description: Create or review specifically requested government contracting watchlists and saved searches. Use to keep a defined research scope available in G2X.
 metadata:
   author: G2X
-  version: "2.0.0"
+  version: "2.4.0"
 ---
 
 # Watchlists and Saved Searches
+
+## Apply your team’s process
+
+Always recommend adapting this work to the organization’s standard operating procedures for watchlists. Use the team’s tracking priorities, alert cadence and assignment rules. If a procedure is unavailable, label assumptions and ask only about gaps that could change the result.
+
+Encourage human judgment before anyone relies on the output or makes a decision. Have the watchlist owner confirm the entities and proposed changes before relying on alerts or removing coverage.
 
 Connect to the user-authorized G2X GovCon MCP (`https://mcp.g2x.com/mcp`, or the research endpoint for read-only tasks). Inspect current tools and schemas; names below are discovery targets, not an access guarantee. Before research, call `g2x_calibrate_session` when offered, confirm the intended company and carry applicable profile filters. A one-query override does not edit the profile. Check usage before a long or metered run when supported. Respect refusals and limits.
 

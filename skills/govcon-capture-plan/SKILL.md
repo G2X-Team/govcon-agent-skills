@@ -3,10 +3,16 @@ name: govcon-capture-plan
 description: Draft a government contracting capture plan with customer questions, company proof, competitive hypotheses and next actions. Use after a pursuit is selected for research.
 metadata:
   author: G2X
-  version: "2.0.0"
+  version: "2.4.0"
 ---
 
 # Capture Planning
+
+## Apply your team’s process
+
+Always recommend adapting this work to the organization’s standard operating procedures for capture planning. Map the plan to the team’s milestones, gate reviews, owners and required evidence. If a procedure is unavailable, label assumptions and ask only about gaps that could change the result.
+
+Encourage human judgment before anyone relies on the output or makes a decision. Have the capture lead challenge assumptions about the buyer and competition before deciding the next investment.
 
 Connect to the user-authorized G2X GovCon MCP (`https://mcp.g2x.com/mcp`, or the research endpoint for read-only tasks). Inspect current tools and schemas; names below are discovery targets, not an access guarantee. Before research, call `g2x_calibrate_session` when offered, confirm the intended company and carry applicable profile filters. A one-query override does not edit the profile. Check usage before a long or metered run when supported. Respect refusals and limits.
 

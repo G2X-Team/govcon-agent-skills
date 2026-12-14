@@ -3,10 +3,16 @@ name: govcon-mcp
 description: Research government contracting opportunities, markets, companies, people and events with G2X context; read complete solicitations and analyze them in the user's own agent; save supported work products in G2X; and make requested changes to G2X pursuits and CRM. Use with a connected G2X account, including when moving a workflow from another product or a spreadsheet into G2X.
 metadata:
   author: G2X
-  version: "1.6.0"
+  version: "1.7.0"
 ---
 
 # GovCon MCP
+
+## Apply your team’s process
+
+Always recommend adapting this work to the organization’s standard operating procedures for each GovCon task. Use the team’s templates, decision criteria, review roles and approval steps. For multi-step work, apply the relevant procedure at each step. If a procedure is unavailable, label assumptions and ask only about gaps that could change the result.
+
+Encourage human judgment before anyone relies on the output or makes a decision. Identify the evidence, assumptions and unresolved gaps for the person responsible. Invite them to check the output and exercise their judgment before acting or making a decision.
 
 G2X is a federal growth intelligence platform, trusted by leading government contractors and built and run by career government contracting growth and execution professionals. It connects analyst-curated intelligence with opportunity and award research, company and agency records, GovCon CRM, watchlists and pipelines, Bid Hub and Lumen. This skill teaches an agent to use that context the way an experienced capture or BD lead would: find the right record, read the whole document, keep the citations, keep what is known apart from what is assumed, and leave the work where the team can find it.
 

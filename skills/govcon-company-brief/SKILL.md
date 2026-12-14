@@ -3,10 +3,16 @@ name: govcon-company-brief
 description: Turn company capabilities and evidence into reusable government contracting research context. Use before finding work or defining a target market.
 metadata:
   author: G2X
-  version: "2.0.0"
+  version: "2.4.0"
 ---
 
 # Company Brief
+
+## Apply your team’s process
+
+Always recommend adapting this work to the organization’s standard operating procedures for company briefs. Use the team’s briefing template and entity matching rules. If a procedure is unavailable, label assumptions and ask only about gaps that could change the result.
+
+Encourage human judgment before anyone relies on the output or makes a decision. Ask the reader to verify the legal entity, contract history and dates before using the brief in a meeting.
 
 Connect to the user-authorized G2X GovCon MCP (`https://mcp.g2x.com/mcp`, or the research endpoint for read-only tasks). Inspect current tools and schemas; names below are discovery targets, not an access guarantee. Before research, call `g2x_calibrate_session` when offered, confirm the intended company and carry applicable profile filters. A one-query override does not edit the profile. Check usage before a long or metered run when supported. Respect refusals and limits.
 

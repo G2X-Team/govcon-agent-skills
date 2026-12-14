@@ -3,10 +3,16 @@ name: govcon-award-notice-review
 description: Verify federal contract awards and vehicles against matched SAM Award Notices, cited summaries, exact spending totals and vendor socioeconomic checks. Use when validating incumbent awards, vehicle orders or vendor eligibility before a bid or teaming decision.
 metadata:
   author: G2X
-  version: "2.3.0"
+  version: "2.4.0"
 ---
 
 # Award Notice Review
+
+## Apply your team’s process
+
+Always recommend adapting this work to the organization’s standard operating procedures for award verification. Follow the team’s source hierarchy and rules for matching notices to awards. If a procedure is unavailable, label assumptions and ask only about gaps that could change the result.
+
+Encourage human judgment before anyone relies on the output or makes a decision. Ask a reviewer to reconcile the award ID, recipient, amount and dates with the source notice before relying on the result.
 
 Connect to the user-authorized G2X GovCon MCP (`https://mcp.g2x.com/mcp`, or the research endpoint for read-only tasks). Inspect current tools and schemas; names below are discovery targets, not an access guarantee. Before research, call `g2x_calibrate_session` when offered, confirm the intended company and carry applicable profile filters. A one-query override does not edit the profile. Check usage before a long or metered run when supported. Respect refusals and limits.
 

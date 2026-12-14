@@ -1,5 +1,10 @@
 # Changelog
 
+## Unreleased
+
+- All 28 skills now recommend adapting each task to your organization’s standard operating procedures. Each names the evidence to check and the human decision or review that follows.
+- The skill validator checks for this guidance in every standalone entry point.
+
 ## 2.3.0 (2026-12-07)
 
 ### Added

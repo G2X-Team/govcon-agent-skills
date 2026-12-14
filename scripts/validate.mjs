@@ -16,6 +16,7 @@
 //    so each skill works when installed alone.
 // 6. README.md lists exactly the skill folders present, and its relative links resolve.
 // 7. server.json parses and names a streamable HTTP remote.
+// 8. Every skill recommends local procedures and human review.
 
 import { readFileSync, readdirSync, existsSync } from "node:fs";
 import { join, dirname, resolve, sep } from "node:path";
@@ -131,10 +132,19 @@ for (const folder of skillNames) {
     errors.push(`skills/${folder}: missing SKILL.md`);
     continue;
   }
-  const fm = readFileSync(join(dir, "SKILL.md"), "utf8").match(/^---\n([\s\S]*?)\n---\n/)?.[1];
+  const entry = readFileSync(join(dir, "SKILL.md"), "utf8");
+  const fm = entry.match(/^---\n([\s\S]*?)\n---\n/)?.[1];
   if (fm === undefined) {
     errors.push(`${relEntry}: missing YAML frontmatter`);
     continue;
+  }
+  // Every entry point can be installed on its own. Check the instructions, not the catalog description.
+  const body = entry.slice(entry.indexOf("\n---\n", 4) + 5).replace(/\s+/g, " ");
+  if (!/standard operating procedures|\bSOPs?\b/i.test(body)) {
+    errors.push(`${relEntry}: describe how to adapt this task to the organization's procedures`);
+  }
+  if (!/human (?:judgment|review)|review by a person/i.test(body)) {
+    errors.push(`${relEntry}: identify what needs human judgment before acting`);
   }
   const field = (key) =>
     fm.match(new RegExp(`^${key}:[ \\t]*(.*?)[ \\t]*$`, "m"))?.[1].replace(/^(["'])(.*)\1$/, "$2");

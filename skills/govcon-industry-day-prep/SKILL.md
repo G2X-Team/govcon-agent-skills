@@ -3,10 +3,16 @@ name: govcon-industry-day-prep
 description: Research a government industry day and prepare an attendance decision and useful questions. Use for event preparation, not automatic registration.
 metadata:
   author: G2X
-  version: "2.0.0"
+  version: "2.4.0"
 ---
 
 # Industry Day Preparation
+
+## Apply your team’s process
+
+Always recommend adapting this work to the organization’s standard operating procedures for industry days. Follow the team’s event brief, contact rules and debrief format. If a procedure is unavailable, label assumptions and ask only about gaps that could change the result.
+
+Encourage human judgment before anyone relies on the output or makes a decision. Have the attending lead verify logistics and approve questions and any information the team expects to share.
 
 Connect to the user-authorized G2X GovCon MCP (`https://mcp.g2x.com/mcp`, or the research endpoint for read-only tasks). Inspect current tools and schemas; names below are discovery targets, not an access guarantee. Before research, call `g2x_calibrate_session` when offered, confirm the intended company and carry applicable profile filters. A one-query override does not edit the profile. Check usage before a long or metered run when supported. Respect refusals and limits.
 
